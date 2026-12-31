@@ -1,0 +1,104 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+}
+
+.container {
+    border: 3px solid;color: blue;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.top {
+    background: darkblue;
+    color: white;
+    padding: 10px;
+}
+
+.tagline {
+    padding: 5px 12px;
+    font-size: 11px;
+}
+
+header {
+    background: blue;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+}
+
+input {
+    padding: 8px;
+    width: 215px;
+    border-radius: 5px;
+    border: none;
+}
+
+nav {
+    background: skyblue;
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.hero {
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+
+h1 {
+    color: darkblue;
+    font-size: 28px;
+}
+
+button {
+    background: yellow;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.bags {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.bags img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+
+@media(max-width: 500px) {
+    header, .hero {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
